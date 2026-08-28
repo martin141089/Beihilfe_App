@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "dokumentenarchiv": {
+      "type": "http",
+      "url": "https://mcp.fewo-ruppichteroth.de/mcp",
+      "headers": {
+        "Authorization": "Bearer ${DOKUMENTENARCHIV_MCP_TOKEN}"
+      }
+    }
+  }
+}
